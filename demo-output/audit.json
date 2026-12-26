@@ -1,0 +1,17 @@
+{
+  "audit": {
+    "input": 290,
+    "invalid": 1,
+    "duplicates": 1,
+    "conflicts": 0
+  },
+  "currency": "USD",
+  "forecast": {
+    "month": "2026-01",
+    "method": "linear",
+    "cents": 128873,
+    "linearMAE": 6875.491582491585,
+    "naiveMAE": 13693.333333333334,
+    "backtests": 3
+  }
+}

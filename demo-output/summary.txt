@@ -1,0 +1,9 @@
+Sales summary
+
+Observed revenue: USD 15423.50 across 12 months.
+Highest observed month: 2025-06 (USD 1375.40).
+Leading product: Desk lamp (USD 9860.00).
+Next-month estimate for 2026-01: USD 1288.73 using linear. Backtest MAE: USD 68.75 over 3 months.
+
+Data quality: 1 invalid, 1 duplicate and 0 conflicting rows excluded.
+Revenue excludes adjustments for tax, refunds and discounts. The last observed month must be complete. Forecasts are estimates and may miss seasonal changes.
